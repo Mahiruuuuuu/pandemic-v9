@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "pandemic",
+  "version": "${version}",
+  "name": "Siêu Đại Dịch Zombie",
+  "description": "Zombie thông minh và siêu trăng máu.",
+  "license": "MIT",
+  "icon": "assets/pandemic/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.pandemic.Pandemic"
+    ],
+    "client": [
+      "com.pandemic.client.PandemicClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
